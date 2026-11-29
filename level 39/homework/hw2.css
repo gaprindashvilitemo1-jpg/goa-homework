@@ -1,0 +1,14 @@
+.container {
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  height: 100vh;   
+}
+.box {
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+}
+.b1 { width: 240px; 
+    background: #e8ecff; 
+}

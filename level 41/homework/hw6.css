@@ -1,0 +1,26 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 50px 80px 110px 65px;
+    gap: 12px;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.box:nth-child(1) {
+    background-color: #ff7675;
+}
+
+.box:nth-child(2) {
+    background-color: #74b9ff;
+}
+
+.box:nth-child(3) {
+    background-color: #55efc4;
+    color: #222;
+}

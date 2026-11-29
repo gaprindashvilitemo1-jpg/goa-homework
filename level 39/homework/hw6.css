@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  height: 360px;         
+  gap: 12px;
+  background: #f1f3f9;
+}
+.box {
+  width: 200px;
+  padding: 14px;
+  background: #e8ecff;
+  border-radius: 12px;
+}
+.b1 { 
+    align-self: flex-start; 
+} 
+.b2 { 
+    align-self: center; 
+}     
+.b3 { 
+    align-self: flex-end; 
+}

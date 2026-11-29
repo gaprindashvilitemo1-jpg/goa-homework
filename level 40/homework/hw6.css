@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+  flex-wrap: wrap-reverse;    
+  align-content: flex-start;
+  background: lightblue;
+  height: 70vh;
+}
+
+div {
+  border-radius: 20px;
+  padding: 20px;
+  gap: 1px;
+  border: 1px solid black;
+  height: 10px;
+  background: blueviolet;
+}

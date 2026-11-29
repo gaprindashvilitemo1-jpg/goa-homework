@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 14px;
+  height: 150px;
+}
+
+div {
+  border-radius: 20px;
+  padding: 50px;
+  gap: 10px;
+  border: 1px solid black;
+  height: 50px;
+}

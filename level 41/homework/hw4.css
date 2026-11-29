@@ -1,0 +1,21 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 60px 100px 140px;
+    gap: 15px;
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.box:nth-child(odd) {
+    background-color: #0984e3;
+}
+
+.box:nth-child(even) {
+    background-color: #00cec9;
+}

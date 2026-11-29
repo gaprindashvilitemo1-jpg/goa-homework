@@ -1,0 +1,24 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 30px;
+    gap: 20px;
+    margin: auto;
+}
+.div {
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 4px 4px solid gray;
+}
+.div1 {
+    background: rgb(0, 0, 0);
+}
+.div2 {
+     background: rgb(117, 15, 15);
+}
+.div3 {
+     background: rgb(118, 7, 182);
+}
+.div4 {
+    background: purple;
+}

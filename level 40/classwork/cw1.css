@@ -1,0 +1,23 @@
+
+.container {
+    display: flex;
+    height: 500px;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 2px solid black;
+}
+.div1 {
+    width: 100px;
+    height: 60px;
+    background-color: lightblue;
+}
+.div3 {
+    width: 100px;
+    height: 60px;
+    background-color: lightblue;
+}
+.div5 {
+    width: 100px;
+    height: 60px;
+    background-color: lightblue;
+}

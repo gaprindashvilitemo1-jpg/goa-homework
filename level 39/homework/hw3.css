@@ -1,0 +1,25 @@
+body {
+    display: flex; 
+  justify-content: center; 
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex; 
+  justify-content: center; 
+  align-items: center;  
+  flex-direction: column;
+  gap: 15px;               
+  width: 240px;
+  height: 400px;
+  background: #f1f3f9;
+}
+.box {
+  width: 180px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #0f2275;
+  color: #ffffff;
+  cursor: pointer;
+}

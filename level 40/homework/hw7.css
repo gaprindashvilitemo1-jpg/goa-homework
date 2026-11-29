@@ -1,0 +1,40 @@
+.container {
+  display: flex;
+  background-color: azure;
+  border-radius: 5px;
+  width: 600px;
+  height: 400px;
+  margin: 10px;
+}
+
+div {
+  display: flex;
+  border: none;
+  width: 100px;
+  height: 100px;
+  background: black;
+  gap: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  
+}
+.div1 {
+  align-self: flex-start;
+  background: grey;
+}
+.div2 {
+  align-self: center;
+  background: grey;
+}
+.div3 {
+  align-self: flex-end;
+  background: grey;
+}
+.div4 {
+  align-self: center;
+  background: grey;
+}
+.div5 {
+  align-self: flex-start;
+  background: grey;
+}
