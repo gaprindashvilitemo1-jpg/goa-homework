@@ -1,0 +1,43 @@
+.grid4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   
+    grid-template-rows: repeat(3, 70px); 
+    gap: 10px;
+}
+
+.box1 {
+    background: red;
+}
+.box2 {
+    background: blue;
+}
+.box3 {
+    background: green;
+}
+.box4 {
+    background: purple;
+}
+.box5 {
+    background: yellow;
+}
+.box6 {
+    background: black;
+}
+.box7 {
+    background: orange;
+}
+.box8 {
+    background: lightblue;
+}
+.box9 {
+    background: lightsalmon;
+}
+.box10 {
+    background: lightgray;
+}
+.box11 {
+    background: lightgreen;
+}
+.box12 {
+    background: lightsteelblue;
+}
